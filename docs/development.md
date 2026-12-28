@@ -11,6 +11,10 @@ gate uses Rust 1.92.0, pinned in `rust-toolchain.toml`, to satisfy `rfd`'s minim
 
 ## Install
 
+Pillow temporarily builds from a hash-pinned upstream fix for GHSA-rr9w-vmjp-9cg9.
+Install a C/C++ compiler and JPEG and zlib headers first. On macOS, use Xcode Command Line
+Tools and `brew install jpeg-turbo`. On Ubuntu, use `sudo apt install g++ libjpeg-dev zlib1g-dev`.
+
 From the repository root:
 
 ```bash

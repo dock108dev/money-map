@@ -64,6 +64,11 @@ jobs:
           cache: pnpm
           cache-dependency-path: web/pnpm-lock.yaml
 
+      - name: Install Pillow build dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends g++ libjpeg-dev zlib1g-dev
+
       - name: Install locked dependencies
         run: |
           pnpm --dir web install --frozen-lockfile
